@@ -1,0 +1,195 @@
+ /* reset dan font */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      background-color: #f8f9fa;
+    }
+
+    /* navbar */
+    .nav {
+      width: 100%;
+      background: #0077ff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 999;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .nav-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: auto;
+      padding: 10px 20px;
+    }
+
+    .nav-content ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-content li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-content li a:hover {
+      color: #ffee58;
+    }
+
+    .logo img {
+      width: 100px;
+    }
+
+    /* beranda section */
+    .beranda {
+      height: 100dvh;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(to bottom right, #2196f3, #21cbf3);
+      color: white;
+      padding-top: 80px; /* agar tidak ketutup navbar */
+    }
+
+    .beranda img {
+      max-width: 300px;
+      width: 100%;
+      height: auto;
+    }
+
+    .beranda-content {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .beranda h1 {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    .beranda h4 {
+      font-weight: 400;
+    }
+
+    /* tentang section */
+    .tentang {
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      background-color: #ffffff;
+      padding: 80px 20px;
+    }
+
+    .tentang img {
+      width: 400px;
+      max-width: 90%;
+      border-radius: 10px;
+    }
+
+    .tentang-content h1 {
+      font-family: 'Unbounded', sans-serif;
+      color: #333;
+    }
+
+    .tentang-content p {
+      color: #555;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    /* kegiatan section */
+    .kegiatan {
+      min-height: 100dvh;
+      background: linear-gradient(to bottom right, #6dd5fa, #2980b9);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .kegiatan h1 {
+      font-family: 'Unbounded', sans-serif;
+      margin-bottom: 40px;
+    }
+
+    .kartu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      border: none;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    /* responsive */
+    @media (max-width: 992px) {
+      .beranda-content {
+        flex-direction: column;
+      }
+
+      .tentang {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .tentang img, .tentang div {
+        width: 100%;
+        max-width: 500px;
+      }
+
+      .nav-content ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .beranda h1 {
+        font-size: 1.5rem;
+      }
+
+      .beranda h4 {
+        font-size: 1rem;
+      }
+
+      .card {
+        width: 90%;
+      }
+    }
